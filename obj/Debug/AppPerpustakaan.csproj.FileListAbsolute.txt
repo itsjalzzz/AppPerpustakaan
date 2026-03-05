@@ -1,0 +1,16 @@
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppPerpustakaan\bin\Debug\AppPerpustakaan.exe.config
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppPerpustakaan\bin\Debug\AppPerpustakaan.exe
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppPerpustakaan\bin\Debug\AppPerpustakaan.pdb
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppPerpustakaan\obj\Debug\AppPerpustakaan.csproj.AssemblyReference.cache
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppPerpustakaan\obj\Debug\AppPerpustakaan.csproj.SuggestedBindingRedirects.cache
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppPerpustakaan\obj\Debug\AppPerpustakaan.Properties.Resources.resources
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppPerpustakaan\obj\Debug\AppPerpustakaan.csproj.GenerateResource.cache
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppPerpustakaan\obj\Debug\AppPerpustakaan.csproj.CoreCompileInputs.cache
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppPerpustakaan\obj\Debug\AppPerpustakaan.exe
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppPerpustakaan\obj\Debug\AppPerpustakaan.pdb
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppPerpustakaan\obj\Debug\AppPerpustakaan.EditPenerbit.resources
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppPerpustakaan\obj\Debug\AppPerpustakaan.DataPenerbit.resources
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppPerpustakaan\obj\Debug\AppPerpustakaan.TambahPenerbit.resources
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppPerpustakaan\obj\Debug\AppPerpustakaan.DataBuku.resources
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppPerpustakaan\obj\Debug\AppPerpustakaan.EditBuku.resources
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppPerpustakaan\obj\Debug\AppPerpustakaan.TambahDataBuku.resources
